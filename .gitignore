@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+dist_electron/
+.DS_Store
+.vite/
+*.log
+*.tsbuildinfo
+.env
+.env.local
+out/
+release/
